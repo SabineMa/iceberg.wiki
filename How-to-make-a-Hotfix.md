@@ -5,7 +5,7 @@ You also have an older branch, in this example it is version **1.04**.
 
 You want to change some code in **both** branches. This could happen, if you have to make a hotfix. 
 
-You will create a branch for the fix and merge it in master and in version 1.04.
+You will create a branch called myFirsthotfix for the fix and merge it in master and in version 1.04.
 
 Each single step will be described.
 
@@ -81,6 +81,10 @@ This creates a merge of the myFirstHotfix code into the current 1.04 working cop
 
 At the end of this step, you merged the new code into version 1.04. No change yet to master.
 
+Until now, everything is done local.
+
+Now commit this into the remote repository by clicking on push. The code is pushed to 1.04 on the remote. 
+
 # commit in master
 You are not finished because you want to apply this changes also in master. For this, change the repository to master so that is appears in bold in the repository (checkout branch). If this branch is much newer than the branch from where you started your hotfix (in this example, 1.04) then you see a lot of code here. It shows all the code which is not in the hotfix (because this started in the old version 1.04) but in the target. This is ok, because we have a lot of new stuff in the new version. But we also want this simple new fix of myFirstHotfix in our master version. We assume that there are no conflicts e.g. the method already existing.
 
@@ -92,13 +96,11 @@ merge
 
  ![merge master ](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-preview%20merge%20master.png)
 
-Until now, everything is done local.
-
 Now you have 2 commits to push if you want.
 
 ![2 commits](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-2commits.png)
 
-committing them to push all to the remote repository.
+ 
 
 
 
