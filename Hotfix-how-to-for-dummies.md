@@ -34,6 +34,11 @@ And commit it into the myFirstHotfix branch
 
 ![commit](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-commit%20bugfix.png)
 
+Now you have one more branch in the repositories branches list.
+
+![3 branches now](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-3branches.png)
+
+
 
 
 
