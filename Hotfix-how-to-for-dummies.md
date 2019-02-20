@@ -1,0 +1,42 @@
+Assume you have one **master** branch where your current development is done.
+You also have an older branch, e.g. version **1.04**.
+
+Now you want to change some code in **both** branches.
+
+And you do not know so much about iceberg/git. 
+This step by step doc should help you.
+
+First, open the repository manager
+
+![open repository manager](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-repomanager.png)
+
+Be sure that you have both branches local
+
+![branches](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-branches.png)
+
+You checkout branch 1.04 by right click on it and selecting checkout. This loads the code of the branch 1.04 into your image.
+
+![checkout104](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-checkout104.png)
+
+From this, you create a branch for your fix by click on branch in the repository manager
+
+![create branch](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-createbranch.png)
+
+You see that you now have the myFirstHotfix branch as current branch in the lower left corner of the repositories window (myFirstHotfix at 5186269)
+
+![repository with hotfix ](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-repository.png)
+
+Everything you do now will be committed into this branch.
+
+Now fix the bug/change the code.
+
+And commit it into the myFirstHotfix branch
+
+![commit](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-commit%20bugfix.png)
+
+
+
+
+
+
+ 
