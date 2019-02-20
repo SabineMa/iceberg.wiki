@@ -38,6 +38,15 @@ Now you have one more branch in the repositories branches list.
 
 ![3 branches now](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-3branches.png)
 
+myFirstHotfix is written in bold because this is the current hotfix. 
+Switch to branch 1.04 by selecting it and choose "Checkout branch"
+
+The preview shows the changes which will be done from myFirstHotfix into the 1.04 branch. The working copy is the myFirstHotfix branch. You press checkout and you're changes are applied into 1.04. 
+
+![preview 1.04](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-preview104.png)
+
+Now, 1.04 is bold.
+
 
 
 
