@@ -34,7 +34,7 @@ Everything you do now will be committed into this branch "myFirstHotfix".
 # commit your fix in the fix branch
 Now fix the bug/change the code.
 
-And commit it into the myFirstHotfix branch
+And commit it into the myFirstHotfix branch by selecting the commit button in the working copy of ...
 
 ![commit](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-commit%20bugfix.png)
 
@@ -62,7 +62,7 @@ You see the preview of the merge. press Press "Merge".
 
  ![preview of merge 104](https://github.com/SabineMa/iceberg/blob/master/docs/images/hotfix-preview%20of%20merge%20104%20.png)
 
-
+This creates a merge of the myFirstHotfix code into the current 1.04 working copy.
 
 # commit in master
 You are not finished because you want to apply this changes also in master. For this, change the repository to master so that is appears in bold in the repository (checkout branch). If this branch is much newer than the branch from where you started your hotfix (in this example, 1.04) then you see a lot of code here. It shows all the code which is not in the hotfix (because this started in the old version) but in the target. 
